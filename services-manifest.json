@@ -537,7 +537,438 @@
     }
   ],
   "http_endpoints": {
-    "public": []
+    "public": [],
+    "backend": [
+      {
+        "name": "docker-3004",
+        "url": "http://127.0.0.1:3004/health",
+        "expected_status": [
+          200
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "unit": "docker"
+      },
+      {
+        "name": "lovejoos-frontend-3400",
+        "url": "http://127.0.0.1:3400/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "lovejoos-frontend"
+      },
+      {
+        "name": "wopr-systems-next-3413",
+        "url": "http://127.0.0.1:3413/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "wopr-systems-next"
+      },
+      {
+        "name": "wopr-systems-preview-3415",
+        "url": "http://127.0.0.1:3415/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "wopr-systems-preview"
+      },
+      {
+        "name": "binkerd-us-3416",
+        "url": "http://127.0.0.1:3416/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "binkerd-us"
+      },
+      {
+        "name": "wopr-manifesto-3417",
+        "url": "http://127.0.0.1:3417/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "wopr-manifesto"
+      },
+      {
+        "name": "seonaut-3802",
+        "url": "http://127.0.0.1:3802/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "seonaut"
+      },
+      {
+        "name": "lnbits-5001",
+        "url": "http://127.0.0.1:5001/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "lnbits"
+      },
+      {
+        "name": "nedry-dashboard-5556",
+        "url": "http://127.0.0.1:5556/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "nedry-dashboard"
+      },
+      {
+        "name": "secret-drop-5590",
+        "url": "http://127.0.0.1:5590/health",
+        "expected_status": [
+          200,
+          403
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "secret-drop"
+      },
+      {
+        "name": "sso-bridge-5591",
+        "url": "http://127.0.0.1:5591/healthz",
+        "expected_status": [
+          200
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "unit": "sso-bridge"
+      },
+      {
+        "name": "nedry-trap-5598",
+        "url": "http://127.0.0.1:5598/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "nedry-trap"
+      },
+      {
+        "name": "nedry-honeypot-5599",
+        "url": "http://127.0.0.1:5599/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "nedry-honeypot"
+      },
+      {
+        "name": "bugtrkr-5602",
+        "url": "http://127.0.0.1:5602/healthz",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "bugtrkr"
+      },
+      {
+        "name": "crowdsec-6062",
+        "url": "http://127.0.0.1:6062/",
+        "expected_status": [
+          200,
+          404
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "unit": "crowdsec"
+      },
+      {
+        "name": "wopr-sms-gateway-7890",
+        "url": "http://127.0.0.1:7890/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "wopr-sms-gateway"
+      },
+      {
+        "name": "wopr-control-plane-8001",
+        "url": "http://127.0.0.1:8001/api/health",
+        "expected_status": [
+          200
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "unit": "wopr-control-plane"
+      },
+      {
+        "name": "wopr-yourspace-fed-8020",
+        "url": "http://127.0.0.1:8020/healthz",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "wopr-yourspace-fed"
+      },
+      {
+        "name": "wopr-yourspace-fed-you-8021",
+        "url": "http://127.0.0.1:8021/healthz",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "wopr-yourspace-fed-you"
+      },
+      {
+        "name": "wopr-yourspace-fed-wtprn-8022",
+        "url": "http://127.0.0.1:8022/healthz",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "wopr-yourspace-fed-wtprn"
+      },
+      {
+        "name": "printful-sync-printful-sync-1-8055",
+        "url": "http://127.0.0.1:8055/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "printful-sync-printful-sync-1"
+      },
+      {
+        "name": "barter-web-1-8070",
+        "url": "http://127.0.0.1:8070/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "barter-web-1"
+      },
+      {
+        "name": "nextcloud-8090",
+        "url": "http://127.0.0.1:8090/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "nextcloud"
+      },
+      {
+        "name": "lovejoos-api-8096",
+        "url": "http://127.0.0.1:8096/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "lovejoos-api"
+      },
+      {
+        "name": "commiesocialists-og-prerender-8097",
+        "url": "http://127.0.0.1:8097/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "commiesocialists-og-prerender"
+      },
+      {
+        "name": "dudeabides-og-prerender-8098",
+        "url": "http://127.0.0.1:8098/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "dudeabides-og-prerender"
+      },
+      {
+        "name": "dudeabides-reg-8099",
+        "url": "http://127.0.0.1:8099/",
+        "expected_status": [
+          200,
+          404
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "dudeabides-reg"
+      },
+      {
+        "name": "wopr-user-registry-8201",
+        "url": "http://127.0.0.1:8201/",
+        "expected_status": [
+          200,
+          404
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "unit": "wopr-user-registry"
+      },
+      {
+        "name": "crowdsec-8642",
+        "url": "http://127.0.0.1:8642/health",
+        "expected_status": [
+          200
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "unit": "crowdsec"
+      },
+      {
+        "name": "wopr-headless-prerender-8788",
+        "url": "http://127.0.0.1:8788/",
+        "expected_status": [
+          200,
+          404
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "unit": "wopr-headless-prerender"
+      },
+      {
+        "name": "authentik-server-1-9091",
+        "url": "http://127.0.0.1:9091/",
+        "expected_status": [
+          200
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "container": "authentik-server-1"
+      },
+      {
+        "name": "listmonk-9110",
+        "url": "http://127.0.0.1:9110/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "listmonk"
+      },
+      {
+        "name": "lovejoos-minio-9200",
+        "url": "http://127.0.0.1:9200/health",
+        "expected_status": [
+          200,
+          403
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "lovejoos-minio"
+      },
+      {
+        "name": "lovejoos-minio-9201",
+        "url": "http://127.0.0.1:9201/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "lovejoos-minio"
+      },
+      {
+        "name": "wopr-umami-13001",
+        "url": "http://127.0.0.1:13001/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "wopr-umami"
+      },
+      {
+        "name": "miniflux-18070",
+        "url": "http://127.0.0.1:18070/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "miniflux"
+      },
+      {
+        "name": "wopr-ntfy-18081",
+        "url": "http://127.0.0.1:18081/health",
+        "expected_status": [
+          200
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "container": "wopr-ntfy"
+      },
+      {
+        "name": "buylocal-18096",
+        "url": "http://127.0.0.1:18096/",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "buylocal"
+      },
+      {
+        "name": "saleor-dashboard-dude-19002",
+        "url": "http://127.0.0.1:19002/health",
+        "expected_status": [
+          200
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "saleor-dashboard-dude"
+      },
+      {
+        "name": "cloudflared-20241",
+        "url": "http://127.0.0.1:20241/",
+        "expected_status": [
+          200,
+          404
+        ],
+        "critical": true,
+        "discovered_via": "prod1_manifest",
+        "unit": "cloudflared"
+      },
+      {
+        "name": "saleor-api-dude-28000",
+        "url": "http://127.0.0.1:28000/",
+        "expected_status": [
+          200,
+          404
+        ],
+        "critical": false,
+        "discovered_via": "prod1_manifest",
+        "container": "saleor-api-dude"
+      },
+      {
+        "name": "caddy-18080",
+        "url": "http://127.0.0.1:18080/",
+        "container": "wopr-caddy-rig",
+        "critical": true,
+        "expected_status": [
+          200,
+          503
+        ],
+        "discovered_via": "prod1_manifest"
+      }
+    ]
   },
   "log_noise_filters": []
 }
