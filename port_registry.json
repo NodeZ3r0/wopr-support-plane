@@ -1532,10 +1532,10 @@
       "note": ""
     },
     "9003": {
-      "owner": "group7-peertube",
+      "owner": "wopr-tv",
       "proc": "docker-proxy",
       "cmd": "/usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 9003 -container-ip 172.19.0.13 -container-port 9000 -use-listen-fd",
-      "container": "group7-peertube",
+      "container": "wopr-tv",
       "first_seen": "2026-07-03T11:19:36.101733+00:00",
       "last_seen": "2026-10-30T13:00:01.448798+00:00",
       "expected": null,

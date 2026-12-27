@@ -85,7 +85,7 @@
       "id": "CTR-002",
       "pattern": "peertube-postgres FATAL: database 'peertube' does not exist",
       "host": "wopr-prod",
-      "root_cause": "PeerTube deployed with database name 'peertube_group7' but something tries to connect to 'peertube'.",
+      "root_cause": "PeerTube deployed with database name 'peertube_wopr_tv' but something tries to connect to 'peertube'.",
       "fix": "docker exec peertube-postgres psql -U peertube -d postgres -c 'CREATE DATABASE peertube OWNER peertube'",
       "notes": "FATAL log noise from connection attempts to non-existent db. Creating it eliminates noise. Container stays healthy regardless."
     },
